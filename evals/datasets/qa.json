@@ -1,0 +1,31 @@
+[
+  {
+    "category": "direct factual",
+    "question": "What is the annual leave allowance?",
+    "expected_answer": "Employees are entitled to 20 days of annual paid leave.",
+    "expected_sources": [{"document": "Employee Handbook.pdf", "page": 12}]
+  },
+  {
+    "category": "follow-up",
+    "question": "Can I carry them forward?",
+    "conversation_context": [
+      {"role": "user", "content": "What is the annual leave allowance?"},
+      {"role": "assistant", "content": "Employees are entitled to 20 days of annual paid leave."}
+    ],
+    "expected_answer": "Carry-forward depends on the annual leave carry-forward policy.",
+    "expected_sources": [{"document": "Leave Policy.pdf", "page": 4}]
+  },
+  {
+    "category": "missing answer",
+    "question": "What is the CEO's favorite lunch?",
+    "expected_answer": null,
+    "expected_sources": []
+  },
+  {
+    "category": "exact identifier",
+    "question": "What does policy HR-204 cover?",
+    "expected_answer": "The answer should identify the policy tied to HR-204.",
+    "expected_sources": [{"document": "Policy Index.txt", "page": null}]
+  }
+]
+
